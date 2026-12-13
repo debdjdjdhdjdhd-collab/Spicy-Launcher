@@ -73,7 +73,7 @@ configurations {
 }
 
 android {
-    namespace 'net.com.SpicyLauncher'
+    namespace 'net.kdt.pojavlaunch'
 
     compileSdk = 37
 

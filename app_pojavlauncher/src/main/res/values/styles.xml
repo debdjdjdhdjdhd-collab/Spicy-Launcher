@@ -1,26 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Light or not? -->
+    <!-- Spicy Launcher Custom Dark & Red-Orange Theme -->
     <style name="AppTheme" parent="@style/Theme.AppCompat.NoActionBar">
         <item name="windowNoTitle">true</item>
         <item name="windowActionBar">false</item>
         <item name="android:windowContentOverlay">@null</item>
-        <item name="android:statusBarColor">@color/background_status_bar</item>
-        <item name="android:navigationBarColor">@color/background_app</item>
+
+        <!-- Main Theme Colors (Spicy Red-Orange & Dark) -->
+        <item name="colorPrimary">#FF4500</item>
+        <item name="colorPrimaryDark">#0D0D0D</item>
+        <item name="colorAccent">#FF6B35</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:statusBarColor">#0D0D0D</item>
+        <item name="android:navigationBarColor">#0D0D0D</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#BDBDBD</item>
+        <item name="colorControlNormal">#FF5722</item>
+        <item name="colorControlActivated">#FF4500</item>
+
         <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14.Material</item>
-
         <item name="android:textSize">@dimen/_12ssp</item>
-
     </style>
 
     <style name="LauncherFragment_Divider">
         <item name="android:layout_width">@dimen/padding_tiny</item>
         <item name="android:layout_height">0dp</item>
-        <item name="android:background">@color/divider</item>
+        <item name="android:background">#FF4500</item>
     </style>
 
     <style name="LauncherMenuButton" parent="Widget.AppCompat.Button">
-        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:background">#1E1E1E</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="backgroundTint">#262626</item>
     </style>
 
     <style name="LauncherMenuButton.Universal" parent="LauncherMenuButton">
@@ -30,7 +41,7 @@
     <style name="ThickDivider">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">@dimen/_1sdp</item>
-        <item name="android:background">?android:attr/listDivider</item>
+        <item name="android:background">#FF4500</item>
     </style>
 
     <item name="dimension_tracker" type="id" />
